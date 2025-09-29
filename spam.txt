@@ -1,6 +1,7 @@
 Western Union
 Wired Transfer
 PayPal Transfer
+loli
 ICQ:
 ATM card
 BLACKHAT
@@ -32,3 +33,4 @@ we\.tl
 dosyaupload\.com
 easyupload\.io
 anonymfile\.com
+jumploads\.com
