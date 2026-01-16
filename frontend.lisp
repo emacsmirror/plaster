@@ -2,6 +2,7 @@
 
 (defun call-with-password-protection (function paste &optional (password (post/get "password")))
   (cond ((or (not (eql 3 (dm:field paste "visibility")))
+             (string= (or (dm:field paste "password") "") "")
              (string= (dm:field paste "password") (cryptos:pbkdf2-hash password (config :password-salt))))
          (funcall function))
         ((or* password)
