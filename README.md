@@ -44,3 +44,9 @@ You can also use the customize-group `plaster` to edit some settings:
 
 ## Demo Setup
 An existing Plaster installation is publicly available at [plaster.tymoon.eu](https://plaster.tymoon.eu).
+
+
+# Contribution Policy
+This repository is a part of the Shirakumo Collective and as such follows its [contribution policy](https://shirakumo.org/policy). Please read it before contributing issues tickets or patches.
+
+In particular, any code, art, documentation, or other kinds of contributions made fully, or in part, using large language models or generative models operated by or trained by third parties (such as OpenAI, Google, Microsoft, UZH, whatever) will be entirely and fully rejected.
